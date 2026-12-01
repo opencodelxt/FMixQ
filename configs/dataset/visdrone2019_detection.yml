@@ -13,7 +13,7 @@ train_dataloader:
       type: Compose
       ops: ~
   shuffle: True
-  batch_size: 2
+  batch_size: 4
   num_workers: 2
   drop_last: True 
 
@@ -29,7 +29,7 @@ val_dataloader:
       ops: ~ 
 
   shuffle: False
-  batch_size: 2
+  batch_size: 4
   num_workers: 2
   drop_last: False
 
