@@ -29,6 +29,6 @@ val_dataloader:
       ops: ~ 
 
   shuffle: False
-  batch_size: 4
+  batch_size: 2
   num_workers: 2
   drop_last: False
