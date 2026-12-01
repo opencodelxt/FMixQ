@@ -3,7 +3,7 @@
 
 
 # from .rtdetr import *
-from .rtdetr_WFFCM import *
+from .rtdetr_WGFFM import *
 
 from .hybrid_encoder import *
 
